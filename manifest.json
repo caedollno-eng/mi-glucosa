@@ -1,0 +1,8 @@
+{
+  "name": "Mi Glucosa",
+  "short_name": "Glucosa",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f0fdfa",
+  "theme_color": "#0d9488"
+}
